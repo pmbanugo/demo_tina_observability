@@ -58,4 +58,3 @@ odin run notes/demos/departure_board -define:TINA_RUNTIME_RECORDING_PROFILE=Disa
    Each thread reserves separate ring buffers for `ess` (Essential framework events like supervision recovery and shutdown) and `app` (application events), so noisy domain events can never overwrite crash or supervision diagnostics.
 5. **Why does graceful Shutdown always flush `Station_Summary`, while `exit=71` exits immediately?**
    On clean Shutdown, the Health Monitor waits for all Shards to finish and lets the Output Engine flush every remaining record before closing. On unrecoverable supervision failure (`exit=71`), the Health Monitor exits immediately so a stuck `stderr` pipe can never block the OS supervisor from restarting the process.
-# demo_tina_observability
