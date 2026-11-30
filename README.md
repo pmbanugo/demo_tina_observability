@@ -1,4 +1,4 @@
-# Departure Board Demo — Video Prep Notes
+# Departure Board Demo 
 
 A zero-lock, zero-runtime-allocation, zero-`printf` showcase of **Runtime Recording**, **Supervision**, and **Health Monitoring** in ~255 lines across 3 small files: a `Station`  Isolate (aka actor) dispatches `TRAIN_COUNT` trains across `LINE_COUNT` supervised train `Line` Isolates running on a set number of Shards (configured via `SHARD_COUNT`), while a dedicated background **Output Engine** thread formats and streams structured framework and application records (`stderr` by default).
 
